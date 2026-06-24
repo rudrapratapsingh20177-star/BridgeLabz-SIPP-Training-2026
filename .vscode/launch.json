@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "HarrysAge",
+            "type": "java",
+            "name": "Launch HarrysAge",
+            "request": "launch",
+            "mainClass": "HarrysAge",
+            "projectName": "BridgeLabz-SIPP-Training-2026",
+            "cwd": "${workspaceFolder}/CoreJavaPractice/GRCcodeBase/ProgramElements/practice"
+        }
+    ]
+}
